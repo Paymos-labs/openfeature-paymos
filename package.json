@@ -1,6 +1,6 @@
 {
   "name": "@paymos/openfeature-hook",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency TypeScript/ESM+CJS OpenFeature Hook and Payment-Entitlement Provider for Paymos crypto payment webhooks, monotonic 9-state invoice entitlements, and live/sandbox isolation.",
   "type": "module",
   "license": "MIT",

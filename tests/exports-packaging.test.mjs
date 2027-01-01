@@ -60,7 +60,7 @@ test("packaging: ESM and CJS exports are identical and expose core OpenFeature A
 test("packaging: package.json enforces zero runtime dependencies and OpenFeature peerDep", () => {
   const pkg = JSON.parse(readFileSync(resolve(ROOT, "package.json"), "utf8"));
   assert.equal(pkg.name, "@paymos/openfeature-hook");
-  assert.equal(pkg.version, "1.0.0");
+  assert.match(pkg.version, /^\d+\.\d+\.\d+$/);
   assert.equal(pkg.license, "MIT");
   assert.equal(pkg.author, "Paymos Labs <support@paymos.io>");
   assert.equal(pkg.homepage, "https://paymos.io/docs/server-sdks");
